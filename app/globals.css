@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Background & Foreground */
+    --background: 210 40% 98%;
+    --foreground: 224 71.4% 4.1%;
+    
+    /* Neutral scale - Slate-like */
+    --neutral-50: 210 40% 98%;
+    --neutral-100: 210 40% 96.1%;
+    --neutral-200: 214.3 31.8% 91.4%;
+    --neutral-300: 212.7 26.8% 83.9%;
+    --neutral-400: 215 20.2% 65.1%;
+    --neutral-500: 215.4 16.3% 46.9%;
+    --neutral-600: 215.3 19.3% 34.5%;
+    --neutral-700: 215.3 25% 26.7%;
+    --neutral-800: 217.2 32.6% 17.5%;
+    --neutral-900: 222.2 47.4% 11.2%;
+    --neutral-950: 222.2 84% 4.9%;
+
+    /* Brand / Primary - Rich Violet/Indigo */
+    --brand-50: 250 100% 98%;
+    --brand-100: 251 100% 96%;
+    --brand-200: 250 95% 91%;
+    --brand-300: 250 95% 84%;
+    --brand-400: 250 90% 72%;
+    --brand-500: 250 84% 54%;
+    --brand-600: 250 78% 45%;
+    --brand-700: 250 72% 37%;
+    --brand-800: 250 68% 28%;
+    --brand-900: 250 65% 18%;
+    --brand-950: 250 60% 10%;
+
+    /* Accent / Secondary - Vibrant Pink/Rose */
+    --accent-50: 345 100% 98%;
+    --accent-100: 345 100% 96%;
+    --accent-200: 343 95% 91%;
+    --accent-300: 343 95% 83%;
+    --accent-400: 343 90% 70%;
+    --accent-500: 343 84% 53%;
+    --accent-600: 343 78% 44%;
+    --accent-700: 343 72% 36%;
+    --accent-800: 343 68% 27%;
+    --accent-900: 343 65% 18%;
+    --accent-950: 343 60% 10%;
+
+    /* Board UI elements */
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 250 84% 54%;
+
+    /* Border Radii */
+    --radius-button: 0.5rem;
+    --radius-card: 1rem;
+  }
+
+  .dark {
+    /* Background & Foreground */
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+
+
+    /* Board UI elements */
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 250 84% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans), system-ui, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}

@@ -1,0 +1,90 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        background: "hsl(var(--background) / <alpha-value>)",
+        foreground: "hsl(var(--foreground) / <alpha-value>)",
+        border: "hsl(var(--border) / <alpha-value>)",
+        input: "hsl(var(--input) / <alpha-value>)",
+        ring: "hsl(var(--ring) / <alpha-value>)",
+        brand: {
+          50: "hsl(var(--brand-50) / <alpha-value>)",
+          100: "hsl(var(--brand-100) / <alpha-value>)",
+          200: "hsl(var(--brand-200) / <alpha-value>)",
+          300: "hsl(var(--brand-300) / <alpha-value>)",
+          400: "hsl(var(--brand-400) / <alpha-value>)",
+          500: "hsl(var(--brand-500) / <alpha-value>)",
+          600: "hsl(var(--brand-600) / <alpha-value>)",
+          700: "hsl(var(--brand-700) / <alpha-value>)",
+          800: "hsl(var(--brand-800) / <alpha-value>)",
+          900: "hsl(var(--brand-900) / <alpha-value>)",
+          950: "hsl(var(--brand-950) / <alpha-value>)",
+          DEFAULT: "hsl(var(--brand-500) / <alpha-value>)",
+        },
+        accent: {
+          50: "hsl(var(--accent-50) / <alpha-value>)",
+          100: "hsl(var(--accent-100) / <alpha-value>)",
+          200: "hsl(var(--accent-200) / <alpha-value>)",
+          300: "hsl(var(--accent-300) / <alpha-value>)",
+          400: "hsl(var(--accent-400) / <alpha-value>)",
+          500: "hsl(var(--accent-500) / <alpha-value>)",
+          600: "hsl(var(--accent-600) / <alpha-value>)",
+          700: "hsl(var(--accent-700) / <alpha-value>)",
+          800: "hsl(var(--accent-800) / <alpha-value>)",
+          900: "hsl(var(--accent-900) / <alpha-value>)",
+          950: "hsl(var(--accent-950) / <alpha-value>)",
+          DEFAULT: "hsl(var(--accent-500) / <alpha-value>)",
+        },
+        neutral: {
+          50: "hsl(var(--neutral-50) / <alpha-value>)",
+          100: "hsl(var(--neutral-100) / <alpha-value>)",
+          200: "hsl(var(--neutral-200) / <alpha-value>)",
+          300: "hsl(var(--neutral-300) / <alpha-value>)",
+          400: "hsl(var(--neutral-400) / <alpha-value>)",
+          500: "hsl(var(--neutral-500) / <alpha-value>)",
+          600: "hsl(var(--neutral-600) / <alpha-value>)",
+          700: "hsl(var(--neutral-700) / <alpha-value>)",
+          800: "hsl(var(--neutral-800) / <alpha-value>)",
+          900: "hsl(var(--neutral-900) / <alpha-value>)",
+          950: "hsl(var(--neutral-950) / <alpha-value>)",
+        },
+      },
+      spacing: {
+        "18": "4.5rem",
+        "22": "5.5rem",
+        "30": "7.5rem",
+        "128": "32rem",
+        "144": "36rem",
+      },
+      borderRadius: {
+        "4xl": "2rem",
+        "5xl": "2.5rem",
+        "button": "var(--radius-button)",
+        "card": "var(--radius-card)",
+      },
+      boxShadow: {
+        subtle: "0 2px 10px rgba(0, 0, 0, 0.05)",
+        premium: "0 10px 30px -10px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.05)",
+        glass: "0 8px 32px 0 rgba(0, 0, 0, 0.08)",
+        glow: "0 0 20px rgba(99, 102, 241, 0.15)",
+        "glow-accent": "0 0 20px rgba(236, 72, 153, 0.15)",
+      },
+      backgroundImage: {
+        "primary-gradient": "linear-gradient(135deg, hsl(var(--brand-500)) 0%, hsl(var(--accent-500)) 100%)",
+        "dark-gradient": "linear-gradient(180deg, hsl(var(--neutral-950)) 0%, hsl(var(--neutral-900)) 100%)",
+        "glass-gradient": "linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%)",
+        "card-gradient": "linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%)",
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
